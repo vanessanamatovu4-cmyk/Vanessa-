@@ -1,0 +1,23 @@
+def university_age(age,name):
+    if age <= 19:
+       print(f"{name} university is not for you")
+    elif age == 20:
+       print("f{name} your just a vacist")
+    else:
+       print(f"{name} university is your safe heaven")
+university_age(21 , "Vanessa")
+
+
+input("what is your name?:")
+input("what would you like to have today?:")
+quantity= int(input("in what quantity?:"))
+price= int(input("what is the price of each?:"))
+Total= quantity * price
+print(f"Your total is $ {Total}")
+
+import math
+
+a=int(input("what is side A?:"))
+b=int(input("what is side B?:"))
+c=math.sqrt(pow(a,2) + pow(b,2))
+print(f"Side C is {c} ")
